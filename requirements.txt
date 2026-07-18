@@ -1,0 +1,6 @@
+pytest
+selenium
+playwright
+Appium-Python-Client
+pytest-html
+requests
